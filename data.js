@@ -108,5 +108,5 @@ const PPL = [
   ["Dr. Deepak Kumar", "Dr. Vishwanath Karad MIT World Peace University"],
   ["Dr. Prashant Rawat", "IIT Madras"],
   ["Dr. Dipanjan Majumdar", "Imperial College London, UK"],
-  ["Dr. Chhote Lal Shah", "University of Illinois Urbana-Champaign, USA"]
+  ["Dr. Chhote Lal Shah", "KAIST, South Korea"]
 ];
