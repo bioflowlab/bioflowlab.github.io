@@ -22,12 +22,6 @@ if (LIVE) $('vids').querySelectorAll('a').forEach(a => a.addEventListener('click
   a.replaceWith(d);
 }));
 
-/* citations */
-$('nums').innerHTML = ['Citations', 'h-index', 'i10-index'].map((n, i) => `<div><b>${SCHOLAR.all[i]}</b><span>${n}</span></div>`).join('');
-$('snapd').innerHTML = `${SCHOLAR.since[0]} citations since 2021. From <a href="https://scholar.google.com/citations?user=wocdHicAAAAJ&hl=en">Google Scholar</a>, ${SCHOLAR.date}.`;
-const top = Math.max(...SCHOLAR.years.map(y => y[1]));
-$('years').innerHTML = SCHOLAR.years.map(y => `<div>${y[1]}<i style="height:${y[1] / top * 72}%"></i>’${String(y[0]).slice(2)}</div>`).join('');
-
 /* publication list */
 let topic = 'all', type = 'all';
 const chip = (k, n, on) => `<button data-k="${k}" aria-pressed="${on}">${n}</button>`;

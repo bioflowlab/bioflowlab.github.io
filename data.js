@@ -56,9 +56,6 @@ const NEWS = [
   ["2026", "New paper on transverse cell spacing in air-cooled battery packs in Thermal Science and Engineering Progress.", "https://doi.org/10.1016/j.tsep.2026.104803", "Read the paper"]
 ];
 
-// Google Scholar figures, read on the date shown
-const SCHOLAR = { date: "25 Dec 2026", all: [460, 12, 15], since: [420, 12, 15], years: [[2017, 2], [2018, 3], [2019, 5], [2020, 29], [2021, 32], [2022, 55], [2023, 77], [2024, 96], [2025, 74], [2026, 82]] };
-
 const TOPICS = { viv: "Vortex-induced vibration", wake: "Bluff-body wakes", flex: "Flexible structures", bio: "Swimming and flight", recon: "Flow reconstruction", btms: "Battery cooling", other: "Other" };
 
 // img: a looping picture img/<name>.webp, with img/<name>.jpg for visitors who prefer no motion
